@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JAHAN'S LAB — Plant Molecular Genetics &amp; Metabolic Engineering | GEB, SUST</title>
+  <meta name="description" content="JAHAN'S LAB at the Department of Genetic Engineering &amp; Biotechnology, Shahjalal University of Science and Technology (SUST), led by Prof. Md Asraful Jahan, PhD. Research in genetics, molecular biology, phytoalexin gene regulatory networks, RNA-seq, and metabolic engineering." />
+  <meta property="og:title" content="JAHAN'S LAB — Molecular Genetics &amp; Metabolic Engineering (SUST)" />
+  <meta property="og:description" content="Research laboratory led by Prof. Md Asraful Jahan, PhD at Shahjalal University of Science and Technology, Sylhet, Bangladesh." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Sans:wght@400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,500;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" id="lab-brand">
+        <span class="brand-mark">JAHAN&rsquo;S LAB</span>
+        <span class="brand-sub">GEB &middot; SUST</span>
+      </a>
+
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links" id="desktop-nav">
+          <li><a href="#research">Research</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#publications">Publications</a></li>
+          <li><a href="#people">People</a></li>
+          <li><a href="#honors">Honors</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-controls">
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Toggle color theme" title="Toggle light/dark theme">
+          <svg id="theme-icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg id="theme-icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button type="button" id="mobile-menu-toggle" class="icon-btn menu-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation">
+    <ul>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#people">People</a></li>
+      <li><a href="#honors">Honors</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main id="main-content">
+    <!-- ================================================================
+         1. HERO
+         ================================================================ -->
+    <section id="hero" class="hero" aria-labelledby="hero-heading">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <p class="eyebrow">Department of Genetic Engineering &amp; Biotechnology &middot; Shahjalal University of Science and Technology</p>
+            <h1 id="hero-heading" class="hero-title">JAHAN&rsquo;S LAB</h1>
+            <p class="hero-mission">
+              Led by <strong>Prof. Md Asraful Jahan, PhD</strong>, our laboratory investigates <strong>plant gene regulatory networks</strong>, transcription factors (<span class="gene">GmNAC42-1</span>, <span class="gene">GmMYB29A2</span>), and <strong>phytoalexin metabolic engineering</strong> to understand stress resilience and bioactive secondary metabolism.
+            </p>
+
+            <ul class="interest-list" aria-label="Core research areas">
+              <li>Genetics</li>
+              <li>Molecular Biology</li>
+              <li>Metabolic Engineering</li>
+              <li>Biotechnology</li>
+            </ul>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#projects" id="cta-research">Explore Research</a>
+              <a class="btn btn-secondary" href="#publications" id="cta-publications">Publications (11)</a>
+              <a class="btn btn-secondary" href="#people" id="cta-people">Meet the Team</a>
+            </div>
+          </div>
+
+          <figure class="hero-figure">
+            <img src="assets/hero-illustration.jpg" alt="Editorial botanical and molecular genetics illustration of soybean leaves intertwined with isoflavonoid ring structures and gene regulatory network nodes" width="691" height="762" />
+            <figcaption>
+              Editorial motif: <em>Glycine max</em> phytoalexin biosynthesis &amp; transcriptional regulatory network (<span class="gene">GmNAC42-1</span> / <span class="gene">GmMYB29A2</span>).
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="metrics-strip" aria-label="Verified laboratory overview">
+          <div>
+            <p class="metric-value">11</p>
+            <p class="metric-label">Peer-reviewed publications (2011–2023)</p>
+          </div>
+          <div>
+            <p class="metric-value">2 + 6</p>
+            <p class="metric-label">Active &amp; completed research projects</p>
+          </div>
+          <div>
+            <p class="metric-value">12</p>
+            <p class="metric-label">Supervised trainees (2 graduate, 10 undergrad)</p>
+          </div>
+          <div>
+            <p class="metric-value">2007–Present</p>
+            <p class="metric-label">Faculty service at GEB, SUST</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         2. RESEARCH FOCUS
+         ================================================================ -->
+    <section id="research" class="section" aria-labelledby="research-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">01 &middot; Scientific Focus</p>
+            <h2 id="research-heading" class="section-title">Research Areas</h2>
+            <p class="section-lead">
+              Integrating wet-lab molecular genetics, plant transformation, and computational transcriptomics across model and crop systems.
+            </p>
+          </div>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <span class="pillar-num">01 &middot; Transcriptional Regulation</span>
+            <h3 class="pillar-title">Phytoalexin Gene Regulatory Networks</h3>
+            <p class="pillar-body">
+              Investigating abiotic and biotic elicitation of anticancer and neuroprotective glyceollins in soybean. Work led by Prof. Jahan identified <span class="gene">GmNAC42-1</span>—the first conserved phytoalexin GRN regulator across soybean and <em>Arabidopsis</em>—alongside R2R3-type MYB <span class="gene">GmMYB29A2</span>, essential for full glyceollin activation and resistance to race 1 <em>Phytophthora sojae</em>.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-num">02 &middot; Transcriptomics &amp; Genomics</span>
+            <h3 class="pillar-title">RNA-seq &amp; Genome-Wide Gene Family Analysis</h3>
+            <p class="pillar-body">
+              Dissecting phytoalexin biosynthetic networks via RNA-seq dataset analysis and conducting genome-wide <em>in silico</em> identification and expression characterization of major regulatory gene families—including MYB and NAC transcription factors in soybean and the CPP (Cysteine-rich Polycomb-like Protein) family in wheat (<em>Triticum aestivum</em>).
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-num">03 &middot; Genetic Engineering</span>
+            <h3 class="pillar-title">Plant Transformation &amp; Metabolic Engineering</h3>
+            <p class="pillar-body">
+              Applying soybean hairy root transformation for gene function analysis, <em>Agrobacterium</em>-mediated transformation and regeneration protocols in sticky rice variety Berion, <em>in vitro</em> propagation of Satkara (<em>Citrus macroptera</em>), and nanoparticle-based genetic transformation techniques.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <span class="pillar-num">04 &middot; Applied Biotechnology</span>
+            <h3 class="pillar-title">Microbial &amp; Computational Biotechnology</h3>
+            <p class="pillar-body">
+              Extending molecular cloning, structural 3D modeling, and <em>in silico</em> bioinformatics to microbial amylase optimization (<em>Bacillus</em> sp.), microbial lipid production from rice straw hydrolysates (<em>Lipomyces starkeyi</em>), Sec61&alpha; translocation subunit modeling (<em>Penicillium ochrochloron</em>), and epitope-based peptide vaccine characterization.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         3. RESEARCH PROJECTS (2 Active + 6 Previous)
+         ================================================================ -->
+    <section id="projects" class="section" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">02 &middot; Ongoing &amp; Completed Work</p>
+            <h2 id="projects-heading" class="section-title">Research Projects</h2>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter research projects">
+            <button type="button" class="filter-btn active" data-project-filter="all" id="proj-all">All (8)</button>
+            <button type="button" class="filter-btn" data-project-filter="active" id="proj-active">Active (2)</button>
+            <button type="button" class="filter-btn" data-project-filter="previous" id="proj-prev">Previous (6)</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- Active (2) -->
+          <article class="project-card" data-project-status="active">
+            <span class="badge badge-active">Active Research</span>
+            <h3 class="project-title">Determination of Gene Regulatory Network in Phytoalexins Biosynthesis in Plants Using the Analysis of RNA-seq Dataset</h3>
+            <p class="project-meta">Transcriptomics &middot; Gene Regulatory Networks &middot; Phytoalexins</p>
+          </article>
+
+          <article class="project-card" data-project-status="active">
+            <span class="badge badge-active">Active Research</span>
+            <h3 class="project-title">Characterization of GmMYB and GmNAC Transcription Factors Regulating Glyceollins Biosynthesis in Soybean</h3>
+            <p class="project-meta">Molecular Genetics &middot; Glycine max &middot; Transcription Factors</p>
+          </article>
+
+          <!-- Previous (6) -->
+          <article class="project-card" data-project-status="previous">
+            <span class="badge badge-completed">Completed Project</span>
+            <h3 class="project-title">Computational Based Genome Wide Identification and Characterization of MYB Transcription Factor for Developing Abiotic Stress Tolerant Soybean</h3>
+            <p class="project-meta">Genome-Wide Analysis &middot; Abiotic Stress &middot; Soybean</p>
+          </article>
+
+          <article class="project-card" data-project-status="previous">
+            <span class="badge badge-completed">Completed Project</span>
+            <h3 class="project-title">In silico Identification and Characterization of Transcription Factors Regulating Glyceollins Biosynthesis in Soybean</h3>
+            <p class="project-meta">In Silico Genomics &middot; Glyceollin Biosynthesis</p>
+          </article>
+
+          <article class="project-card" data-project-status="previous">
+            <span class="badge badge-completed">Completed Project</span>
+            <h3 class="project-title">Genome Wide Identification and in silico Characterization of the NAC Gene Family for Developing Abiotic Stress Tolerant Soybean</h3>
+            <p class="project-meta">NAC Gene Family &middot; Abiotic Stress Resilience</p>
+          </article>
+
+          <article class="project-card" data-project-status="previous">
+            <span class="badge badge-completed">Completed Project</span>
+            <h3 class="project-title">Identification and Expression Analysis of CPP (Cystein-rich Polycomb-like Protein) Gene Family in wheat (<em>Triticum aestivum</em>)</h3>
+            <p class="project-meta">Expression Analysis &middot; Wheat Genomics</p>
+          </article>
+
+          <article class="project-card" data-project-status="previous">
+            <span class="badge badge-completed">Completed Project</span>
+            <h3 class="project-title">Development of Effective Plant Regeneration Protocol and <em>Agrobacterium</em>-Mediated Genetic Transformation in Sticky Rice Variety Berion</h3>
+            <p class="project-meta">Plant Tissue Culture &middot; Genetic Transformation</p>
+          </article>
+
+          <article class="project-card" data-project-status="previous">
+            <span class="badge badge-completed">Completed Project</span>
+            <h3 class="project-title">Production and Optimization of Extracellular Amylase Enzyme from Newly Isolated <em>Bacillus</em> sp. for Removal of Sizing Materials from Cotton Based Fabrics</h3>
+            <p class="project-meta">Microbial Biotechnology &middot; Industrial Enzymes</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         4. PUBLICATIONS (All 11 Verified Papers with DOIs)
+         ================================================================ -->
+    <section id="publications" class="section" aria-labelledby="publications-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">03 &middot; Peer-Reviewed Literature</p>
+            <h2 id="publications-heading" class="section-title">Publications</h2>
+            <p class="section-lead">
+              11 peer-reviewed journal articles listed on Prof. Md Asraful Jahan&rsquo;s official SUST profile (2011–2023). Search by gene, author, or journal.
+            </p>
+          </div>
+        </div>
+
+        <div class="pub-toolbar">
+          <div class="pub-search-wrap">
+            <svg class="pub-search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="search" id="pub-search" class="pub-search" placeholder="Filter publications (e.g., glyceollin, RNA-seq, NAC)..." aria-label="Search publications" />
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter publications by topic">
+            <button type="button" class="filter-btn active" data-pub-filter="all" id="pub-filter-all">All (11)</button>
+            <button type="button" class="filter-btn" data-pub-filter="grn" id="pub-filter-grn">Glyceollin &amp; GRN (5)</button>
+            <button type="button" class="filter-btn" data-pub-filter="biotech" id="pub-filter-biotech">Transformation &amp; Biotech (4)</button>
+            <button type="button" class="filter-btn" data-pub-filter="computational" id="pub-filter-comp">Computational &amp; Structural (2)</button>
+          </div>
+        </div>
+
+        <ol class="pub-list" id="pub-list">
+          <li class="pub-item" data-pub-cat="grn" data-citation="Lin A J, Monsalvo I, Ly M, Jahan MA, Wi D, Martirosyan I, Kovinich N. (2023). RNA-seq dissects incomplete activation of glyceollin biosynthesis by soybean transcription factors GmMYB29A2 and GmNAC42-1. Plants, 12(3):545. https://doi.org/10.3390/plants12030545">
+            <span class="pub-year">2023</span>
+            <div>
+              <h3 class="pub-title">RNA-seq dissects incomplete activation of glyceollin biosynthesis by soybean transcription factors GmMYB29A2 and GmNAC42-1</h3>
+              <p class="pub-authors">A Jie Lin, Ivan Monsalvo, Melissa Ly, <strong>Md. Asraful Jahan</strong>, Dasol Wi, Izabella Martirosyan, Nik Kovinich</p>
+              <p class="pub-venue">Plants, 2023 Jan 25; 12(3): 545</p>
+              <div class="pub-actions">
+                <a class="pub-link" href="https://doi.org/10.3390/plants12030545" target="_blank" rel="noopener noreferrer">DOI &nearr;</a>
+                <button type="button" class="pub-copy-btn">Copy citation</button>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub-item" data-pub-cat="biotech" data-citation="Lin J, Wi D, Ly M, Jahan MA, Pullano S, Martirosyan I, Kovinich N. (2023). Soybean Hairy Root Transformation for the Analysis of Gene Function. Journal of Visualized Experiments, (195). https://doi.org/10.3791/65485">
+            <span class="pub-year">2023</span>
+            <div>
+              <h3 class="pub-title">Soybean Hairy Root Transformation for the Analysis of Gene Function</h3>
+              <p class="pub-authors">Jie Lin, D Wi, Melissa Ly, <strong>Md Asraful Jahan</strong>, S Pullano, I Martirosyan, Nik Kovinich</p>
+              <p class="pub-venue">Journal of Visualized Experiments (JoVE), 2023 May 5; (195)</p>
+              <div class="pub-actions">
+                <a class="pub-link" href="https://doi.org/10.3791/65485" target="_blank" rel="noopener noreferrer">DOI &nearr;</a>
+                <button type="button" class="pub-copy-btn">Copy citation</button>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub-item" data-pub-cat="biotech" data-citation="Ahmed S, Gao X, Jahan MA, Adams M, Wu N, Kovinich N. (2021). Nanoparticle-based genetic transformation of Cannabis sativa. Journal of Biotechnology, 326:48-51. https://doi.org/10.1016/j.jbiotec.2020.12.014">
+            <span class="pub-year">2021</span>
+            <div>
+              <h3 class="pub-title">Nanoparticle-based genetic transformation of <em>Cannabis sativa</em></h3>
+              <p class="pub-authors">Sajjad Ahmed, Xuefei Gao, <strong>Md. Asraful Jahan</strong>, Maxwell Adams, Nianqiang Wu, Nik Kovinich</p>
+              <p class="pub-venue">Journal of Biotechnology, Vol. 326, 20 January 2021, pp. 48–51</p>
+              <div class="pub-actions">
+                <a class="pub-link" href="https://doi.org/10.1016/j.jbiotec.2020.12.014" target="_blank" rel="noopener noreferrer">DOI &nearr;</a>
+                <button type="button" class="pub-copy-btn">Copy citation</button>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub-item" data-pub-cat="grn" data-citation="Jahan MA, Harris B, Lowery M, Infante AM, Percifield RJ, Kovinich N. (2020). Glyceollin Transcription Factor GmMYB29A2 Regulates Soybean Resistance to Phytophthora sojae. Plant Physiology, 183:430-546. https://doi.org/10.1104/pp.19.01293">
+            <span class="pub-year">2020</span>
+            <div>
+              <h3 class="pub-title">Glyceollin Transcription Factor GmMYB29A2 Regulates Soybean Resistance to <em>Phytophthora sojae</em></h3>
+              <p class="pub-authors"><strong>Jahan MA</strong>, Brianna Harris, Matthew Lowery, Aniello M. Infante, Ryan J. Percifield, Nik Kovinich</p>
+              <p class="pub-venue">Plant Physiology&reg;, June 2020, Volume 183, pp. 430–546</p>
+              <div class="pub-actions">
+                <a class="pub-link" href="https://doi.org/10.1104/pp.19.01293" target="_blank" rel="noopener noreferrer">DOI &nearr;</a>
+                <button type="button" class="pub-copy-btn">Copy citation</button>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub-item" data-pub-cat="grn" data-citation="Jahan MA, Kovinich N. (2019). Acidity stress for the systemic elicitation of glyceollin phytoalexins in soybean plants. Plant Signaling & Behavior, Taylor & Francis. https://doi.org/10.1080/15592324.2019.1604018">
+            <span class="pub-year">2019</span>
+            <div>
+              <h3 class="pub-title">Acidity stress for the systemic elicitation of glyceollin phytoalexins in soybean plants</h3>
+              <p class="pub-authors"><strong>Jahan MA</strong>, N Kovinich</p>
+              <p class="pub-venue">Plant Signaling &amp; Behavior, Taylor &amp; Francis, 2019</p>
+              <div class="pub-actions">
+                <a class="pub-link" href="https://doi.org/10.1080/15592324.2019.1604018" target="_blank" rel="noopener noreferrer">DOI &nearr;</a>
+                <button type="button" class="pub-copy-btn">Copy citation</button>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub-item" data-pub-cat="grn" data-citation="Jahan MA, Harris B, Lowery M, Coburn K, Infante AM, Percifield RJ, Ammer AG, Kovinich N. (2019). The NAC family transcription factor GmNAC42–1 regulates biosynthesis of the anticancer and neuroprotective glyceollins in soybean. BMC Genomics, 20:149. https://doi.org/10.1186/s12864-019-5524-5">
+            <span class="pub-year">2019</span>
+            <div>
+              <h3 class="pub-title">The NAC family transcription factor GmNAC42–1 regulates biosynthesis of the anticancer and neuroprotective glyceollins in soybean</h3>
+              <p class="pub-authors"><strong>Jahan MA</strong>, Harris B, Lowery M, Coburn K, Infante AM, Percifield RJ, Ammer AG, Kovinich N</p>
+              <p class="pub-venue">BMC Genomics, 2019; 20: 149</p>
+              <div class="pub-actions">
+                <a class="pub-link" href="https://doi.org/10.1186/s12864-019-5524-5" target="_blank" rel="noopener noreferrer">DOI &nearr;</a>
+                <button type="button" class="pub-copy-btn">Copy citation</button>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub-item" data-pub-cat="grn" data-citation="Farrell KC*, Jahan MA*, Kovinich N. (2017). Distinct mechanisms of biotic and chemical elicitors enable additive elicitation of the anticancer phytoalexin glyceollin I. Molecules, 22:1261-1273. https://doi.org/10.3390/molecules22081261">
+            <span class="pub-year">2017</span>
+            <div>
+              <h3 class="pub-title">Distinct mechanisms of biotic and chemical elicitors enable additive elicitation of the anticancer phytoalexin glyceollin I</h3>
+              <p class="pub-authors">Farrell KC*, <strong>Jahan MA*</strong>, Kovinich N <em>(*co-first authors)</em></p>
+              <p class="pub-venue">Molecules, 2017; 22: 1261–1273</p>
+              <div class="pub-actions">
+                <a class="pub-link" href="https://doi.org/10.3390/molecules22081261" target="_blank" rel="noopener noreferrer">DOI &nearr;</a>
+                <button type="button" class="pub-copy-btn">Copy citation</button>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub-item" data-pub-cat="computational" data-citation="Saha CK, Hasan MM, Hossain MM, Jahan MA, Azad AK. (2017). In Silico identification and characterization of common epitope-based peptide vaccine for Nipah and Hendra viruses. Asian Pacific Journal of Tropical Medicine, 10(6):529-538. https://doi.org/10.1016/j.apjtm.2017.06.016">
+            <span class="pub-year">2017</span>
+            <div>
+              <h3 class="pub-title"><em>In Silico</em> identification and characterization of common epitope-based peptide vaccine for Nipah and Hendra viruses</h3>
+              <p class="pub-authors">Saha CK, Hasan MM, Hossain MM, <strong>Jahan MA</strong>, Azad AK</p>
+              <p class="pub-venue">Asian Pacific Journal of Tropical Medicine, 2017; 10(6): 529–538</p>
+              <div class="pub-actions">
+                <a class="pub-link" href="https://doi.org/10.1016/j.apjtm.2017.06.016" target="_blank" rel="noopener noreferrer">DOI &nearr;</a>
+                <button type="button" class="pub-copy-btn">Copy citation</button>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub-item" data-pub-cat="biotech" data-citation="Azad AK, Yousuf A, Ferdous A, Hasan MM, Karim MR, Jahan MA. (2014). Production of Microbial Lipids from Rice Straw Hydrolysates by Lipomyces starkeyi for Biodiesel Synthesis. Journal of Microbial & Biochemical Technology, S8:008. https://doi.org/10.4172/1948-5948.S8-008">
+            <span class="pub-year">2014</span>
+            <div>
+              <h3 class="pub-title">Production of Microbial Lipids from Rice Straw Hydrolysates by <em>Lipomyces starkeyi</em> for Biodiesel Synthesis</h3>
+              <p class="pub-authors">Abul Kalam Azad, Abu Yousuf, Atia Ferdous, Md Mahbub Hasan, Md. Rezaul Karim, <strong>Md Asraful Jahan</strong></p>
+              <p class="pub-venue">Journal of Microbial &amp; Biochemical Technology, 2014; S8: 008</p>
+              <div class="pub-actions">
+                <a class="pub-link" href="https://doi.org/10.4172/1948-5948.S8-008" target="_blank" rel="noopener noreferrer">DOI &nearr;</a>
+                <button type="button" class="pub-copy-btn">Copy citation</button>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub-item" data-pub-cat="biotech" data-citation="Jahan MA, Saifullah MK, Chowdhury MR, Begom S, Hossain MS. (2012). In vitro Propagation of Embryonic Explants of Satkara (Citrus macroptera Montrouz). International Journal of Sustainable Crop Production (IJSCP), 7(1):19-24.">
+            <span class="pub-year">2012</span>
+            <div>
+              <h3 class="pub-title"><em>In vitro</em> Propagation of Embryonic Explants of Satkara (<em>Citrus macroptera</em> Montrouz)</h3>
+              <p class="pub-authors"><strong>MA Jahan</strong>, MK Saifullah, MR Chowdhury, S Begom, MS Hossain</p>
+              <p class="pub-venue">Int. J. of Sustain. Crop Prod. (IJSCP), 7(1): 19–24, February 2012</p>
+              <div class="pub-actions">
+                <a class="pub-link" href="https://typeset.io/pdf/in-vitro-propagation-of-embryonic-explants-of-satkara-citrus-2mroxlayjq.pdf" target="_blank" rel="noopener noreferrer">PDF &nearr;</a>
+                <button type="button" class="pub-copy-btn">Copy citation</button>
+              </div>
+            </div>
+          </li>
+
+          <li class="pub-item" data-pub-cat="computational" data-citation="Azad AK, Jahan MA, Hasan MM, Ishikawa T, Sawa Y, Shibata H. (2011). Molecular Cloning and Sequence and 3D models Analysis of the Sec61α Subunit of protein translocation Complex of Penicillium ochrochloron. Biochemistry and Molecular Biology Reports, 44(11):719-724. https://doi.org/10.5483/BMBRep.2011.44.11.719">
+            <span class="pub-year">2011</span>
+            <div>
+              <h3 class="pub-title">Molecular Cloning and Sequence and 3D Models Analysis of the Sec61&alpha; Subunit of Protein Translocation Complex of <em>Penicillium ochrochloron</em></h3>
+              <p class="pub-authors">Abul Kalam Azad, <strong>Md Asraful Jahan</strong>, Md. Mahbub Hasan, Takahiro Ishikawa, Yoshihiro Sawa, Hitoshi Shibata</p>
+              <p class="pub-venue">Biochemistry and Molecular Biology Reports, 2011; Vol. 44(11): pp. 719–724</p>
+              <div class="pub-actions">
+                <a class="pub-link" href="https://doi.org/10.5483/BMBRep.2011.44.11.719" target="_blank" rel="noopener noreferrer">DOI &nearr;</a>
+                <button type="button" class="pub-copy-btn">Copy citation</button>
+              </div>
+            </div>
+          </li>
+        </ol>
+
+        <p id="pub-empty" class="pub-empty" hidden>No publications match your search filter.</p>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         5. PEOPLE (Principal Investigator + Student Member)
+         ================================================================ -->
+    <section id="people" class="section" aria-labelledby="people-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">04 &middot; Research Group</p>
+            <h2 id="people-heading" class="section-title">People</h2>
+          </div>
+        </div>
+
+        <!-- Principal Investigator -->
+        <article class="pi-card" id="pi-profile">
+          <div class="pi-portrait-wrap">
+            <div class="pi-avatar">
+              <img
+                src="https://alpha.sust.edu/storage/users/photos/sust-639-7745f0c3.png"
+                alt="Portrait of Prof. Md Asraful Jahan, PhD"
+                onerror="this.hidden=true; this.nextElementSibling.hidden=false;"
+              />
+              <span class="avatar-monogram" hidden aria-hidden="true">AJ</span>
+            </div>
+
+            <div class="pi-quick-links">
+              <a class="mini-link" href="https://alpha.sust.edu/dept/geb/jahan-gen@sust.edu" target="_blank" rel="noopener noreferrer">SUST Profile &nearr;</a>
+              <a class="mini-link" href="https://alpha.sust.edu/dept/geb/jahan-gen@sust.edu/cv" target="_blank" rel="noopener noreferrer">Official CV &nearr;</a>
+              <a class="mini-link" href="mailto:jahan-gen@sust.edu">Email PI</a>
+            </div>
+          </div>
+
+          <div>
+            <span class="badge badge-active">Principal Investigator</span>
+            <h3 class="pi-name">Md Asraful Jahan, PhD</h3>
+            <p class="pi-role">
+              Professor &amp; Students Adviser &middot; Department of Genetic Engineering &amp; Biotechnology, Shahjalal University of Science and Technology (SUST)
+            </p>
+            <p class="pi-bio">
+              Inspired early by molecular genetics and cloning breakthroughs, Prof. Jahan earned his B.Sc. (Hons), M.Sc. (First Class First Position in both), and MPhil from the University of Rajshahi before joining GEB at SUST in 2007. He completed his PhD in Genetics and Developmental Biology in Dr. Nik Kovinich&rsquo;s laboratory at West Virginia University (2015–2019), uncovering conserved transcriptional regulators (<span class="gene">GmNAC42-1</span> and <span class="gene">GmMYB29A2</span>) governing soybean glyceollin biosynthesis and resistance against race 1 <em>Phytophthora sojae</em>.
+            </p>
+
+            <div class="pi-credentials">
+              <div>
+                <h4 class="cred-heading">Education</h4>
+                <ul class="cred-list">
+                  <li><strong>PhD, Genetics and Developmental Biology</strong> — West Virginia University, USA</li>
+                  <li><strong>MPhil, Biological Sciences</strong> — University of Rajshahi, Bangladesh</li>
+                  <li><strong>M.Sc., Genetics and Breeding</strong> — University of Rajshahi (First Class First Position)</li>
+                  <li><strong>B.Sc. (Hons), Genetics and Breeding</strong> — University of Rajshahi (First Class First Position)</li>
+                </ul>
+              </div>
+              <div>
+                <h4 class="cred-heading">Academic Appointments</h4>
+                <ul class="cred-list">
+                  <li><strong>Aug 2019 – Present:</strong> Associate Professor, promoted to Professor — Dept. of GEB, SUST</li>
+                  <li><strong>Aug 2015 – Aug 2019:</strong> Graduate Research Assistant &amp; Teaching Assistant — Kovinich Lab, West Virginia University</li>
+                  <li><strong>Oct 2007 – Aug 2015:</strong> Lecturer, promoted to Assistant Professor — Dept. of GEB, SUST</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- Student Members -->
+        <h3 class="members-heading">Students &amp; Trainees</h3>
+        <div class="members-grid">
+          <article class="member-card" id="member-younus">
+            <div class="member-top">
+              <span class="member-badge-avatar" aria-hidden="true">YK</span>
+              <div>
+                <h4 class="member-name">Md. Younus Kabir</h4>
+                <p class="member-role">Undergraduate Research Student &middot; B.Sc. GEB, SUST (2023–2026)</p>
+              </div>
+            </div>
+            <p class="member-desc">
+              Undergraduate researcher in Genetic Engineering &amp; Biotechnology working under the supervision of Prof. Md Asraful Jahan, with interests in molecular genomics, computational biology, and public health epidemiology (R, PyRx, Open Babel, YASARA, PyMOL, BIOVIA).
+            </p>
+            <div class="pi-quick-links">
+              <a class="mini-link" href="https://kabirmylab.github.io" target="_blank" rel="noopener noreferrer">Portfolio &nearr;</a>
+              <a class="mini-link" href="https://github.com/kabirmylab" target="_blank" rel="noopener noreferrer">GitHub &nearr;</a>
+              <a class="mini-link" href="mailto:kabirmy.me@gmail.com">Email</a>
+            </div>
+            <span class="todo-pill">TODO: Add Younus&rsquo;s specific project title &amp; portrait photo in Jahan&rsquo;s Lab.</span>
+          </article>
+
+          <article class="member-card" id="member-cohort">
+            <div class="member-top">
+              <span class="member-badge-avatar" aria-hidden="true">12</span>
+              <div>
+                <h4 class="member-name">Graduate &amp; Undergraduate Cohort</h4>
+                <p class="member-role">2 Graduate &middot; 10 Undergraduate Trainees (SUST Record)</p>
+              </div>
+            </div>
+            <p class="member-desc">
+              Prof. Jahan actively supervises graduate (M.Sc.) and undergraduate thesis researchers in plant molecular genetics, RNA-seq analysis, and biotechnology, and serves as Students Adviser for the Department of Genetic Engineering &amp; Biotechnology at SUST.
+            </p>
+            <span class="todo-pill">TODO: Add individual profiles for other current lab members and alumni with their consent.</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         6. AWARDS & RECOGNITIONS
+         ================================================================ -->
+    <section id="honors" class="section" aria-labelledby="honors-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">05 &middot; Distinctions &amp; Grants</p>
+            <h2 id="honors-heading" class="section-title">Awards &amp; Recognitions</h2>
+            <p class="section-lead">
+              Verified academic honors, research travel grants, and national gold medals awarded to Prof. Md Asraful Jahan.
+            </p>
+          </div>
+        </div>
+
+        <div class="honors-grid">
+          <article class="honor-group">
+            <span class="badge badge-gold">Research Grants &middot; 2018</span>
+            <h3 class="honor-group-title">Research Awards</h3>
+            <ul class="honor-list">
+              <li><strong>ASPB Midwest Section Travel Grant Award (2018)</strong> — American Society of Plant Biologists Midwest Meeting, Iowa State University, USA (March 3–4, 2018).</li>
+              <li><strong>Graduate Research Enrichment Grant (2018)</strong> — West Virginia University, USA.</li>
+            </ul>
+          </article>
+
+          <article class="honor-group">
+            <span class="badge badge-gold">Gold Medals &amp; Academic Honors</span>
+            <h3 class="honor-group-title">National &amp; University Awards</h3>
+            <ul class="honor-list">
+              <li><strong>Prime Minister Gold Medal Award (2005)</strong> — First Class First Position among 343 students, Faculty of Life and Earth Sciences, University of Rajshahi.</li>
+              <li><strong>Aghrani Bank Gold Medal Award (2009)</strong> — First Class First Position, Faculty of Life and Earth Sciences, University of Rajshahi.</li>
+              <li><strong>Shah Makhdum Hall Gold Medal Award (2005)</strong> — Excellence in B.Sc. (Hons) Examination, University of Rajshahi.</li>
+              <li><strong>Rajshahi University Awards (B.Sc. Hons &amp; M.Sc. Thesis)</strong> — 1st Position (First Class First), Dept. of Genetics and Breeding.</li>
+            </ul>
+          </article>
+
+          <article class="honor-group">
+            <span class="badge badge-gold">Fellowships &amp; Scholarships</span>
+            <h3 class="honor-group-title">Merit Fellowships</h3>
+            <ul class="honor-list">
+              <li><strong>Dutch-Bangla Bank MPhil Fellowship (2007–2008)</strong> — Sponsored by DBBL Foundation.</li>
+              <li><strong>Rajshahi University MPhil Fellowship (2006–2007)</strong> — Institute of Biological Sciences, University of Rajshahi.</li>
+              <li><strong>UGC Merit Scholarship</strong> — University Grants Commission of Bangladesh for First Class First Position among 343 students (B.Sc. Hons 2002).</li>
+              <li><strong>Rajshahi University Undergraduate Scholarships</strong> (all academic years) &amp; Junior Scholarship (Class VIII).</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         7. CONTACT & JOIN THE LAB
+         ================================================================ -->
+    <section id="contact" class="section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">06 &middot; Collaboration &amp; Inquiries</p>
+            <h2 id="contact-heading" class="section-title">Join Jahan&rsquo;s Lab &amp; Contact</h2>
+          </div>
+        </div>
+
+        <div class="contact-panel">
+          <div>
+            <h3 class="contact-lead">Interested in plant molecular genetics, RNA-seq analysis, or metabolic engineering?</h3>
+            <p class="contact-copy">
+              We welcome motivated undergraduate thesis students, M.Sc. applicants in the Department of Genetic Engineering &amp; Biotechnology at SUST, and domestic or international research collaborators.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="mailto:jahan-gen@sust.edu?subject=Jahan%27s%20Lab%20Inquiry%20(GEB%2C%20SUST)" id="email-pi-cta">
+                Email Prof. Jahan
+              </a>
+              <button type="button" class="btn btn-secondary" id="copy-pi-email" data-email="jahan-gen@sust.edu">
+                Copy PI Email
+              </button>
+            </div>
+          </div>
+
+          <dl class="contact-details">
+            <div>
+              <dt>Principal Investigator</dt>
+              <dd>Prof. Md Asraful Jahan, PhD</dd>
+            </div>
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:jahan-gen@sust.edu">jahan-gen@sust.edu</a></dd>
+            </div>
+            <div>
+              <dt>Phone</dt>
+              <dd><a href="tel:+8801911825536">+880 1911-825536</a></dd>
+            </div>
+            <div>
+              <dt>Location</dt>
+              <dd>Department of Genetic Engineering &amp; Biotechnology, Shahjalal University of Science and Technology, Kumargaon, Sylhet-3114, Bangladesh</dd>
+            </div>
+            <div>
+              <dt>Student Website Coordinator</dt>
+              <dd>Md. Younus Kabir &middot; <a href="mailto:kabirmy.me@gmail.com">kabirmy.me@gmail.com</a> &middot; <a href="https://kabirmylab.github.io" target="_blank" rel="noopener noreferrer">Portfolio</a></dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 JAHAN&rsquo;S LAB &middot; Dept. of Genetic Engineering &amp; Biotechnology, SUST &middot; Source: <a href="https://alpha.sust.edu/dept/geb/jahan-gen@sust.edu" target="_blank" rel="noopener noreferrer">Official SUST Faculty Profile</a></p>
+      <p><a href="#top">Back to top &uarr;</a></p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
